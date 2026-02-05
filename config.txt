@@ -1,0 +1,3 @@
+app_name=SecurityTest
+version=1.0
+debug=true
